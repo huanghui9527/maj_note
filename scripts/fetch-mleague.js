@@ -158,6 +158,15 @@ async function attachPerHand(games, date) {
   const r = ranking.ranking || {};
   const scoreGroup = (r.groups || []).find((g) => /個人スコア/.test(g.name)) || (r.groups || [])[0];
 
+  // 个人排名的 API 数据不含队伍，从全年比赛记录建选手→队伍映射补齐
+  const playerTeam = {};
+  for (const g of games.games || []) {
+    for (const p of g.players || []) {
+      if (!p.name) continue; // 未开赛场次可能无选手信息
+      playerTeam[normName(p.name)] = { team: p.team, img: p.teamImage || '' };
+    }
+  }
+
   const out = {
     fetchedAt: new Date().toISOString(),
     date: yesterday, // 日本时间
@@ -177,7 +186,10 @@ async function attachPerHand(games, date) {
     dayMVP: mvp && { name: mvp.name, team: mvp.team, img: mvp.teamImage || '', point: round1(mvp.point) },
     standings: {
       teams: (r.teams || []).map((t) => ({ rank: t.rank, name: t.name, img: t.image || '', points: t.points, games: t.games })),
-      players: ((scoreGroup && scoreGroup.rows) || []).map((p) => ({ rank: p.rank, name: p.name, points: p.value })),
+      players: ((scoreGroup && scoreGroup.rows) || []).map((p) => {
+        const t = playerTeam[normName(p.name)] || {};
+        return { rank: p.rank, name: p.name, team: t.team || '', img: t.img || '', points: p.value };
+      }),
     },
   };
 
