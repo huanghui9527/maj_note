@@ -2,7 +2,7 @@ name: Update Mahjong Soul Stats
 
 on:
   schedule:
-    - cron: '0 */6 * * *'  # 每 6 小时（UTC 时间）
+    - cron: '23 */6 * * *'  # 每 6 小时（避开整点高峰，降低被调度器延迟/丢弃的概率）
   workflow_dispatch: {}     # 支持在 Actions 页面手动触发
 
 permissions:
