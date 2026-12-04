@@ -2,8 +2,12 @@ name: Update Mahjong Soul Stats
 
 on:
   schedule:
-    - cron: '23 */6 * * *'  # 每 6 小时（避开整点高峰，降低被调度器延迟/丢弃的概率）
+    - cron: '23 */2 * * *'  # 每 2 小时（GitHub 调度器会延迟/丢弃定时任务，提高频率保证每天至少成功一次）
   workflow_dispatch: {}     # 支持在 Actions 页面手动触发
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
 
 permissions:
   contents: write

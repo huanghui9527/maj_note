@@ -125,8 +125,15 @@ async function attachPerHand(games, date) {
 
   // 日本时间的“昨天”
   const yesterday = new Date(Date.now() + JST - 86400000).toISOString().slice(0, 10);
+
+  // 目标日：上次数据落后于昨天（GitHub 调度器丢弃定时任务导致漏抓）时，
+  // 逐日补抓最旧的缺口日，避免某天数据被永久跳过；其余情况抓昨天
+  const stored = fs.existsSync('mleague.json') ? JSON.parse(fs.readFileSync('mleague.json', 'utf8')) : null;
+  const nextDay = (d) => new Date(new Date(d + 'T00:00:00Z').getTime() + 86400000).toISOString().slice(0, 10);
+  const target = stored && stored.date && stored.date < yesterday ? nextDay(stored.date) : yesterday;
+
   const dayGames = (games.games || [])
-    .filter((g) => g.complete && g.date && jstDate(g.date) === yesterday)
+    .filter((g) => g.complete && g.date && jstDate(g.date) === target)
     .sort((a, b) => (a.desk - b.desk) || (a.no - b.no)); // 先按卓位再按局次
 
   // 当日各队得分汇总
@@ -145,7 +152,7 @@ async function attachPerHand(games, date) {
     .sort((a, b) => b.points - a.points);
 
   // 逐把明细（麻雀ウォッチ，失败时自动跳过，不影响主数据）
-  const matched = (await attachPerHand(dayGames, yesterday)) || 0;
+  const matched = (await attachPerHand(dayGames, target)) || 0;
   if (matched) console.log(`已匹配 ${matched} 场逐把明细`);
 
   // 当日个人最佳（单局最高得分）
@@ -169,7 +176,7 @@ async function attachPerHand(games, date) {
 
   const out = {
     fetchedAt: new Date().toISOString(),
-    date: yesterday, // 日本时间
+    date: target, // 日本时间
     hasGames: dayGames.length > 0,
     gamesCount: dayGames.length,
     games: dayGames.map((g) => ({
@@ -193,8 +200,14 @@ async function attachPerHand(games, date) {
     },
   };
 
+  // 内容与已存数据完全一致（忽略 fetchedAt 时间戳）时不写文件，
+  // 避免 CI 每次运行都产生无变化的提交
+  if (stored && stored.date === target && JSON.stringify({ ...stored, fetchedAt: undefined }) === JSON.stringify({ ...out, fetchedAt: undefined })) {
+    console.log('数据无变化，跳过写入 mleague.json');
+    return;
+  }
   fs.writeFileSync('mleague.json', JSON.stringify(out, null, 2) + '\n');
-  console.log(`日本时间 ${yesterday}：${dayGames.length} 场比赛`);
+  console.log(`日本时间 ${target}：${dayGames.length} 场比赛`);
   if (out.hasGames) {
     console.log('当日队伍得分:');
     for (const t of teamDay) console.log(`  ${t.team} ${t.points > 0 ? '+' : ''}${t.points}（${t.tops}着/${t.lasts}着）`);

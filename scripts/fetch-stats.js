@@ -125,16 +125,21 @@ const PLAYER_URL = 'https://amae-koromo.sapk.ch/player/17417542/12';
     process.exit(1);
   }
 
-  const out = {
+  // 段位分数无变化时不写文件（updated 时间戳会导致 CI 每次都产生无变化的提交）
+  const next = {
     name: (extend && extend.body && extend.body.nickname) || '',
     level: pageLevel || '',        // 页面直接显示的段位原文
     score: pageScore || String(stats.body.level.score), // 优先页面显示的分数，API 兜底
-    updated: new Date().toISOString(),
   };
+  const prev = fs.existsSync('stats.json') ? JSON.parse(fs.readFileSync('stats.json', 'utf8')) : null;
+  if (prev && prev.name === next.name && prev.level === next.level && prev.score === next.score) {
+    console.log('段位分数无变化，跳过写入 stats.json');
+    return;
+  }
 
-  fs.writeFileSync('stats.json', JSON.stringify(out, null, 2) + '\n');
+  fs.writeFileSync('stats.json', JSON.stringify({ ...next, updated: new Date().toISOString() }, null, 2) + '\n');
   console.log('已写入 stats.json:');
-  console.log(JSON.stringify(out, null, 2));
+  console.log(JSON.stringify({ ...next, updated: new Date().toISOString() }, null, 2));
 })().catch((e) => {
   console.error(e);
   process.exit(1);
