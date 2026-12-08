@@ -1,242 +1,194 @@
 {
-  "fetchedAt": "2026-12-07T15:45:32.790Z",
-  "date": "2026-12-07",
+  "fetchedAt": "2026-12-08T18:49:05.321Z",
+  "date": "2026-12-08",
   "hasGames": true,
   "gamesCount": 4,
   "games": [
     {
-      "id": "L001_S025_0049_01A",
+      "id": "L001_S025_0050_01A",
       "desk": 0,
       "no": 1,
       "players": [
         {
           "rank": 1,
-          "name": "HIRO 柴田",
-          "team": "EARTH JETS",
-          "img": "/wp/wp-content/uploads/2025/08/jets.png",
-          "point": 70.2
+          "name": "仲林 圭",
+          "team": "U-NEXT Pirates",
+          "img": "/wp/wp-content/uploads/2018/09/pirates_500_500.png",
+          "point": 64.8
         },
         {
           "rank": 2,
-          "name": "多井 隆晴",
-          "team": "渋谷ABEMAS",
-          "img": "/wp/wp-content/uploads/2018/09/4.png",
-          "point": 11.8
+          "name": "逢川 恵夢",
+          "team": "EARTH JETS",
+          "img": "/wp/wp-content/uploads/2025/08/jets.png",
+          "point": 10.4
         },
         {
           "rank": 3,
-          "name": "醍醐 大",
-          "team": "セガサミーフェニックス",
-          "img": "/wp/wp-content/uploads/2018/09/5.png",
-          "point": -23.5
+          "name": "二階堂 亜樹",
+          "team": "EX風林火山",
+          "img": "/assets/media/img/common/furinkazan-square-20261101.png",
+          "point": -21.8
         },
         {
           "rank": 4,
-          "name": "滝沢 和典",
-          "team": "KONAMI 麻雀格闘倶楽部",
-          "img": "/wp/wp-content/uploads/2018/09/konami.png",
-          "point": -58.5
+          "name": "岡田 紗佳",
+          "team": "KADOKAWAサクラナイツ",
+          "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
+          "point": -53.4
         }
       ],
-      "statsUrl": "https://mj-news.net/mleague/games/2026-12-07-a1",
+      "statsUrl": "https://mj-news.net/mleague/games/2026-12-08-a1",
       "seats": [
-        "多井隆晴",
-        "醍醐大",
-        "滝沢和典",
-        "HIRO柴田"
+        "二階堂亜樹",
+        "逢川恵夢",
+        "仲林圭",
+        "岡田紗佳"
       ],
       "hands": [
         {
           "kyoku": "東1局",
           "delta": [
             0,
+            9000,
             0,
-            0,
-            0
+            -9000
           ],
           "events": [
             {
-              "type": "流局",
-              "tenpai": "多井隆晴・醍醐大・滝沢和典・HIRO柴田"
-            }
-          ]
-        },
-        {
-          "kyoku": "東1局1本場",
-          "delta": [
-            12300,
-            -4100,
-            -4100,
-            -4100
-          ],
-          "events": [
-            {
-              "winner": "多井隆晴",
-              "type": "ツモ",
-              "points": 12000,
-              "yaku": "リーチ・ツモ・ピンフ・ドラ1・裏1",
-              "fu": "20符5翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "東1局2本場",
-          "delta": [
-            -1700,
-            -500,
-            -500,
-            2700
-          ],
-          "events": [
-            {
-              "winner": "HIRO柴田",
-              "type": "ツモ",
-              "points": 1100,
-              "yaku": "役牌 中",
-              "fu": "30符1翻"
+              "winner": "逢川恵夢",
+              "type": "ロン",
+              "points": 8000,
+              "yaku": "リーチ・ピンフ・イーペーコー・裏1",
+              "fu": "30符4翻"
             }
           ]
         },
         {
           "kyoku": "東2局",
           "delta": [
-            -1000,
-            -1000,
-            -1000,
-            2000
+            -3000,
+            8000,
+            -3000,
+            -2000
           ],
           "events": [
             {
-              "type": "流局",
-              "tenpai": "HIRO柴田"
+              "winner": "逢川恵夢",
+              "type": "ツモ",
+              "points": 6000,
+              "yaku": "ツモ・タンヤオ・ドラ1",
+              "fu": "30符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東2局1本場",
+          "delta": [
+            -2100,
+            -4100,
+            -2100,
+            8300
+          ],
+          "events": [
+            {
+              "winner": "岡田紗佳",
+              "type": "ツモ",
+              "points": 8000,
+              "yaku": "リーチ・ツモ・ピンフ・ドラ1・赤1",
+              "fu": "20符5翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東3局",
+          "delta": [
+            -5000,
+            -4000,
+            14000,
+            -5000
+          ],
+          "events": [
+            {
+              "winner": "仲林圭",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・ピンフ・タンヤオ・一発",
+              "fu": "20符5翻"
             }
           ]
         },
         {
           "kyoku": "東3局1本場",
           "delta": [
+            8300,
             -2100,
-            -2100,
-            -5100,
-            10300
+            -4100,
+            -2100
           ],
           "events": [
             {
-              "winner": "HIRO柴田",
+              "winner": "二階堂亜樹",
               "type": "ツモ",
               "points": 8000,
-              "yaku": "タンヤオ・ドラ3",
-              "fu": "30符4翻"
+              "yaku": "チンイツ",
+              "fu": "30符5翻"
             }
           ]
         },
         {
           "kyoku": "東4局",
           "delta": [
-            0,
-            0,
-            -13000,
-            13000
+            -3000,
+            -3000,
+            13000,
+            -7000
           ],
           "events": [
             {
-              "winner": "HIRO柴田",
-              "type": "ロン",
+              "winner": "仲林圭",
+              "type": "ツモ",
               "points": 12000,
-              "yaku": "タンヤオ・ドラ3・赤1",
-              "fu": "30符5翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "東4局1本場",
-          "delta": [
-            4200,
-            0,
-            0,
-            -4200
-          ],
-          "events": [
-            {
-              "winner": "多井隆晴",
-              "type": "ロン",
-              "points": 3900,
-              "yaku": "タンヤオ・ドラ1・赤1",
-              "fu": "30符3翻"
+              "yaku": "リーチ・ツモ・ピンフ・一発・ドラ1・赤1",
+              "fu": "20符6翻"
             }
           ]
         },
         {
           "kyoku": "南1局",
           "delta": [
-            -1600,
-            -800,
-            3200,
-            -800
+            -1000,
+            0,
+            0,
+            1000
           ],
           "events": [
             {
-              "winner": "滝沢和典",
-              "type": "ツモ",
-              "points": 3200,
-              "yaku": "ツモ・チートイツ",
-              "fu": "25符3翻"
+              "winner": "岡田紗佳",
+              "type": "ロン",
+              "points": 1000,
+              "yaku": "役牌 南",
+              "fu": "30符1翻"
             }
           ]
         },
         {
           "kyoku": "南2局",
           "delta": [
-            1000,
-            0,
-            -3000,
-            1000
+            -1000,
+            -1000,
+            2000,
+            -1000
           ],
           "events": [
             {
               "type": "流局",
-              "tenpai": "多井隆晴・醍醐大・HIRO柴田"
+              "tenpai": "仲林圭"
             }
           ]
         },
         {
-          "kyoku": "南2局1本場",
-          "delta": [
-            -1300,
-            0,
-            0,
-            2300
-          ],
-          "events": [
-            {
-              "winner": "HIRO柴田",
-              "type": "ロン",
-              "points": 1000,
-              "yaku": "ピンフ",
-              "fu": "30符1翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南3局",
-          "delta": [
-            -3000,
-            0,
-            0,
-            3000
-          ],
-          "events": [
-            {
-              "winner": "HIRO柴田",
-              "type": "ロン",
-              "points": 2000,
-              "yaku": "タンヤオ・ドラ1",
-              "fu": "30符2翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南4局",
+          "kyoku": "南3局1本場",
           "delta": [
             0,
             0,
@@ -248,170 +200,224 @@
               "type": "流局"
             }
           ]
+        },
+        {
+          "kyoku": "南4局2本場",
+          "delta": [
+            0,
+            2600,
+            0,
+            -1600
+          ],
+          "events": [
+            {
+              "winner": "逢川恵夢",
+              "type": "ロン",
+              "points": 1000,
+              "yaku": "タンヤオ",
+              "fu": "30符1翻"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "L001_S025_0049_02A",
+      "id": "L001_S025_0050_02A",
       "desk": 0,
       "no": 2,
       "players": [
         {
           "rank": 1,
-          "name": "高宮 まり",
-          "team": "KONAMI 麻雀格闘倶楽部",
-          "img": "/wp/wp-content/uploads/2018/09/konami.png",
-          "point": 64.4
+          "name": "堀 慎吾",
+          "team": "KADOKAWAサクラナイツ",
+          "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
+          "point": 49.6
         },
         {
           "rank": 2,
-          "name": "逢川 恵夢",
+          "name": "三浦 智博",
           "team": "EARTH JETS",
           "img": "/wp/wp-content/uploads/2025/08/jets.png",
-          "point": 5.6
+          "point": 6.4
         },
         {
           "rank": 3,
-          "name": "多井 隆晴",
-          "team": "渋谷ABEMAS",
-          "img": "/wp/wp-content/uploads/2018/09/4.png",
-          "point": -19.9
+          "name": "瑞原 明奈",
+          "team": "U-NEXT Pirates",
+          "img": "/wp/wp-content/uploads/2018/09/pirates_500_500.png",
+          "point": -15.8
         },
         {
           "rank": 4,
-          "name": "茅森 早香",
-          "team": "セガサミーフェニックス",
-          "img": "/wp/wp-content/uploads/2018/09/5.png",
-          "point": -50.1
+          "name": "永井 孝典",
+          "team": "EX風林火山",
+          "img": "/assets/media/img/common/furinkazan-square-20261101.png",
+          "point": -40.2
         }
       ],
-      "statsUrl": "https://mj-news.net/mleague/games/2026-12-07-a2",
+      "statsUrl": "https://mj-news.net/mleague/games/2026-12-08-a2",
       "seats": [
-        "逢川恵夢",
-        "茅森早香",
-        "多井隆晴",
-        "高宮まり"
+        "堀慎吾",
+        "三浦智博",
+        "瑞原明奈",
+        "永井孝典"
       ],
       "hands": [
         {
           "kyoku": "東1局",
           "delta": [
-            -4000,
-            9000,
-            -3000,
-            -2000
+            0,
+            1000,
+            -1000,
+            0
           ],
           "events": [
             {
-              "winner": "茅森早香",
-              "type": "ツモ",
-              "points": 8000,
-              "yaku": "リーチ・ツモ・ドラ1・赤1・裏1",
-              "fu": "30符5翻"
+              "winner": "三浦智博",
+              "type": "ロン",
+              "points": 1000,
+              "yaku": "役牌 南",
+              "fu": "30符1翻"
             }
           ]
         },
         {
           "kyoku": "東2局",
           "delta": [
-            0,
-            -1000,
-            9000,
-            -8000
+            12000,
+            -6000,
+            -3000,
+            -3000
           ],
           "events": [
             {
-              "winner": "多井隆晴",
-              "type": "ロン",
-              "points": 8000,
-              "yaku": "役牌 發・役牌 中・三暗刻",
-              "fu": "60符4翻"
+              "winner": "堀慎吾",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・ピンフ・ドラ2・赤1・裏1",
+              "fu": "20符7翻"
             }
           ]
         },
         {
           "kyoku": "東3局",
           "delta": [
-            -3000,
-            -2000,
-            7000,
-            -2000
+            -3900,
+            0,
+            4900,
+            -1000
           ],
           "events": [
             {
-              "winner": "多井隆晴",
-              "type": "ツモ",
-              "points": 6000,
-              "yaku": "リーチ・ツモ・ドラ1",
-              "fu": "30符3翻"
+              "winner": "瑞原明奈",
+              "type": "ロン",
+              "points": 3900,
+              "yaku": "リーチ・イーペーコー",
+              "fu": "40符2翻"
             }
           ]
         },
         {
           "kyoku": "東3局1本場",
           "delta": [
-            4300,
-            -1100,
-            -2100,
-            -1100
+            0,
+            0,
+            -1300,
+            1300
           ],
           "events": [
             {
-              "winner": "逢川恵夢",
-              "type": "ツモ",
-              "points": 4000,
-              "yaku": "一気通貫・赤2",
-              "fu": "30符3翻"
+              "winner": "永井孝典",
+              "type": "ロン",
+              "points": 1000,
+              "yaku": "役牌 南",
+              "fu": "30符1翻"
             }
           ]
         },
         {
           "kyoku": "東4局",
           "delta": [
-            -6000,
-            -6000,
-            -6000,
-            18000
+            -1500,
+            -1500,
+            500,
+            500
           ],
           "events": [
             {
-              "winner": "高宮まり",
-              "type": "ツモ",
-              "points": 18000,
-              "yaku": "リーチ・ツモ・裏4",
-              "fu": "40符6翻"
+              "type": "流局",
+              "tenpai": "瑞原明奈・永井孝典"
             }
           ]
         },
         {
           "kyoku": "東4局1本場",
           "delta": [
-            1500,
-            500,
-            -1500,
-            -1500
+            -2700,
+            -2700,
+            -2700,
+            10100
           ],
           "events": [
             {
-              "type": "流局",
-              "tenpai": "逢川恵夢・茅森早香"
+              "winner": "永井孝典",
+              "type": "ツモ",
+              "points": 7800,
+              "yaku": "リーチ・ツモ・ピンフ・赤1",
+              "fu": "20符4翻"
             }
           ]
         },
         {
-          "kyoku": "南1局2本場",
+          "kyoku": "東4局2本場",
           "delta": [
             0,
-            -9600,
+            4500,
             0,
-            10600
+            -4500
           ],
           "events": [
             {
-              "winner": "高宮まり",
+              "winner": "三浦智博",
               "type": "ロン",
+              "points": 3900,
+              "yaku": "役牌 發・ドラ1・赤1",
+              "fu": "30符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局",
+          "delta": [
+            1500,
+            -500,
+            -500,
+            -500
+          ],
+          "events": [
+            {
+              "winner": "堀慎吾",
+              "type": "ツモ",
+              "points": 1500,
+              "yaku": "役牌 白",
+              "fu": "30符1翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局1本場",
+          "delta": [
+            -4100,
+            -2100,
+            9300,
+            -3100
+          ],
+          "events": [
+            {
+              "winner": "瑞原明奈",
+              "type": "ツモ",
               "points": 8000,
-              "yaku": "役牌 中・ホンイツ・赤1",
+              "yaku": "タンヤオ・ドラ2・赤1",
               "fu": "30符4翻"
             }
           ]
@@ -419,41 +425,175 @@
         {
           "kyoku": "南2局",
           "delta": [
-            2600,
-            -2600,
+            -1000,
+            3000,
+            -1000,
+            -1000
+          ],
+          "events": [
+            {
+              "winner": "三浦智博",
+              "type": "ツモ",
+              "points": 3000,
+              "yaku": "リーチ・ツモ",
+              "fu": "30符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南2局1本場",
+          "delta": [
+            8300,
+            -8300,
             0,
             0
           ],
           "events": [
             {
-              "winner": "逢川恵夢",
+              "winner": "堀慎吾",
               "type": "ロン",
-              "points": 2600,
-              "yaku": "タンヤオ・赤1",
-              "fu": "40符2翻"
+              "points": 8000,
+              "yaku": "ピンフ・タンヤオ・イーペーコー・ドラ2",
+              "fu": "30符5翻"
             }
           ]
         },
         {
           "kyoku": "南3局",
           "delta": [
-            6200,
-            -1300,
-            -3600,
-            -1300
+            -3000,
+            13000,
+            -6000,
+            -4000
           ],
           "events": [
             {
-              "winner": "逢川恵夢",
+              "winner": "三浦智博",
               "type": "ツモ",
-              "points": 5200,
-              "yaku": "リーチ・ツモ・ピンフ・赤1",
-              "fu": "20符4翻"
+              "points": 12000,
+              "yaku": "リーチ・ツモ・一発・ドラ1・赤1・裏1",
+              "fu": "40符6翻"
             }
           ]
         },
         {
           "kyoku": "南4局",
+          "delta": [
+            -1000,
+            1000,
+            0,
+            0
+          ],
+          "events": [
+            {
+              "winner": "三浦智博",
+              "type": "ロン",
+              "points": 1000,
+              "yaku": "役牌 發",
+              "fu": "30符1翻"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L001_S025_0050_01B",
+      "desk": 1,
+      "no": 1,
+      "players": [
+        {
+          "rank": 1,
+          "name": "醍醐 大",
+          "team": "セガサミーフェニックス",
+          "img": "/wp/wp-content/uploads/2018/09/5.png",
+          "point": 64.4
+        },
+        {
+          "rank": 2,
+          "name": "下石 戟",
+          "team": "BEAST X",
+          "img": "/wp/wp-content/uploads/2023/07/beast-2.png",
+          "point": 22.2
+        },
+        {
+          "rank": 3,
+          "name": "浅見 真紀",
+          "team": "赤坂ドリブンズ",
+          "img": "/wp/wp-content/uploads/2018/09/1.png",
+          "point": -30.5
+        },
+        {
+          "rank": 4,
+          "name": "多井 隆晴",
+          "team": "渋谷ABEMAS",
+          "img": "/wp/wp-content/uploads/2018/09/4.png",
+          "point": -56.1
+        }
+      ],
+      "statsUrl": "https://mj-news.net/mleague/games/2026-12-08-b1",
+      "seats": [
+        "浅見真紀",
+        "下石戟",
+        "多井隆晴",
+        "醍醐大"
+      ],
+      "hands": [
+        {
+          "kyoku": "東1局",
+          "delta": [
+            -6000,
+            12000,
+            -3000,
+            -3000
+          ],
+          "events": [
+            {
+              "winner": "下石戟",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・ピンフ・三色同順・赤1・裏1",
+              "fu": "20符7翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東2局",
+          "delta": [
+            -2600,
+            0,
+            2600,
+            0
+          ],
+          "events": [
+            {
+              "winner": "多井隆晴",
+              "type": "ロン",
+              "points": 2600,
+              "yaku": "リーチ・ドラ1",
+              "fu": "40符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東3局",
+          "delta": [
+            -1000,
+            4000,
+            -2000,
+            -1000
+          ],
+          "events": [
+            {
+              "winner": "下石戟",
+              "type": "ツモ",
+              "points": 4000,
+              "yaku": "タンヤオ・赤2",
+              "fu": "30符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東4局",
           "delta": [
             0,
             0,
@@ -462,20 +602,107 @@
           ],
           "events": [
             {
-              "winner": "高宮まり",
+              "winner": "醍醐大",
               "type": "ロン",
               "points": 7700,
-              "yaku": "一気通貫・赤1",
+              "yaku": "リーチ・赤1・裏1",
               "fu": "40符3翻"
             }
           ]
         },
         {
-          "kyoku": "南4局1本場",
+          "kyoku": "東4局1本場",
+          "delta": [
+            4200,
+            0,
+            -4200,
+            0
+          ],
+          "events": [
+            {
+              "winner": "浅見真紀",
+              "type": "ロン",
+              "points": 3900,
+              "yaku": "役牌 南・ドラ1・赤1",
+              "fu": "30符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局",
+          "delta": [
+            5800,
+            0,
+            0,
+            -5800
+          ],
+          "events": [
+            {
+              "winner": "浅見真紀",
+              "type": "ロン",
+              "points": 5800,
+              "yaku": "役牌 南・赤2",
+              "fu": "30符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局1本場",
+          "delta": [
+            -1500,
+            -1500,
+            500,
+            1500
+          ],
+          "events": [
+            {
+              "type": "流局",
+              "tenpai": "多井隆晴・醍醐大"
+            }
+          ]
+        },
+        {
+          "kyoku": "南2局2本場",
+          "delta": [
+            0,
+            0,
+            -8600,
+            9600
+          ],
+          "events": [
+            {
+              "winner": "醍醐大",
+              "type": "ロン",
+              "points": 8000,
+              "yaku": "リーチ・ピンフ・ドラ1・裏1",
+              "fu": "30符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局",
+          "delta": [
+            -3000,
+            0,
+            3000,
+            0
+          ],
+          "events": [
+            {
+              "winner": "多井隆晴",
+              "type": "ロン",
+              "points": 2000,
+              "yaku": "リーチ",
+              "fu": "40符1翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局1本場",
           "delta": [
             -1000,
             -1000,
-            3000,
+            2000,
             -1000
           ],
           "events": [
@@ -484,515 +711,327 @@
               "tenpai": "多井隆晴"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "L001_S025_0049_01B",
-      "desk": 1,
-      "no": 1,
-      "players": [
-        {
-          "rank": 1,
-          "name": "鈴木 大介",
-          "team": "BEAST X",
-          "img": "/wp/wp-content/uploads/2023/07/beast-2.png",
-          "point": 65.2
         },
         {
-          "rank": 2,
-          "name": "本田 朋広",
-          "team": "TEAM RAIDEN / 雷電",
-          "img": "/wp/wp-content/uploads/2018/09/6.png",
-          "point": 19.2
-        },
-        {
-          "rank": 3,
-          "name": "尻無濱 航",
-          "team": "KADOKAWAサクラナイツ",
-          "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
-          "point": -23.6
-        },
-        {
-          "rank": 4,
-          "name": "園田 賢",
-          "team": "赤坂ドリブンズ",
-          "img": "/wp/wp-content/uploads/2018/09/1.png",
-          "point": -60.8
-        }
-      ],
-      "statsUrl": "https://mj-news.net/mleague/games/2026-12-07-b1",
-      "seats": [
-        "鈴木大介",
-        "本田朋広",
-        "園田賢",
-        "尻無濱航"
-      ],
-      "hands": [
-        {
-          "kyoku": "東1局",
+          "kyoku": "南3局2本場",
           "delta": [
             -1500,
-            500,
             -1500,
-            500
+            1500,
+            1500
           ],
           "events": [
             {
               "type": "流局",
-              "tenpai": "本田朋広・尻無濱航"
+              "tenpai": "多井隆晴・醍醐大"
             }
           ]
         },
         {
-          "kyoku": "東2局1本場",
+          "kyoku": "南3局3本場",
           "delta": [
+            -8900,
             0,
-            15300,
-            -13300,
-            0
+            0,
+            9900
           ],
           "events": [
             {
-              "winner": "本田朋広",
+              "winner": "醍醐大",
               "type": "ロン",
-              "points": 12000,
-              "yaku": "リーチ・ピンフ・タンヤオ・一発・裏1",
-              "fu": "30符5翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "東2局2本場",
-          "delta": [
-            -1200,
-            3600,
-            -1200,
-            -1200
-          ],
-          "events": [
-            {
-              "winner": "本田朋広",
-              "type": "ツモ",
-              "points": 3000,
-              "yaku": "リーチ・ツモ",
-              "fu": "30符2翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "東2局3本場",
-          "delta": [
-            500,
-            -1500,
-            -1500,
-            500
-          ],
-          "events": [
-            {
-              "type": "流局",
-              "tenpai": "鈴木大介・尻無濱航"
-            }
-          ]
-        },
-        {
-          "kyoku": "東3局4本場",
-          "delta": [
-            -3200,
-            0,
-            0,
-            5200
-          ],
-          "events": [
-            {
-              "winner": "尻無濱航",
-              "type": "ロン",
-              "points": 2000,
-              "yaku": "役牌 發・ドラ1",
-              "fu": "30符2翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "東4局",
-          "delta": [
-            -3000,
-            9000,
-            -2000,
-            -4000
-          ],
-          "events": [
-            {
-              "winner": "本田朋広",
-              "type": "ツモ",
               "points": 8000,
-              "yaku": "リーチ・ツモ・ドラ1・赤2",
-              "fu": "60符5翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南1局",
-          "delta": [
-            3000,
-            -1000,
-            -1000,
-            -1000
-          ],
-          "events": [
-            {
-              "winner": "鈴木大介",
-              "type": "ツモ",
-              "points": 3000,
-              "yaku": "リーチ・ツモ",
-              "fu": "30符2翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南1局1本場",
-          "delta": [
-            13300,
-            -13300,
-            0,
-            0
-          ],
-          "events": [
-            {
-              "winner": "鈴木大介",
-              "type": "ロン",
-              "points": 12000,
-              "yaku": "リーチ・ピンフ・ドラ1・裏1",
-              "fu": "30符4翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南1局2本場",
-          "delta": [
-            0,
-            0,
-            -3200,
-            3200
-          ],
-          "events": [
-            {
-              "winner": "尻無濱航",
-              "type": "ロン",
-              "points": 2600,
-              "yaku": "リーチ・裏1",
-              "fu": "40符2翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南2局",
-          "delta": [
-            0,
-            7700,
-            0,
-            -7700
-          ],
-          "events": [
-            {
-              "winner": "本田朋広",
-              "type": "ロン",
-              "points": 7700,
-              "yaku": "リーチ・イーペーコー・裏1",
-              "fu": "40符3翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南2局1本場",
-          "delta": [
-            8300,
-            -4100,
-            -2100,
-            -2100
-          ],
-          "events": [
-            {
-              "winner": "鈴木大介",
-              "type": "ツモ",
-              "points": 8000,
-              "yaku": "リーチ・ツモ・一気通貫",
-              "fu": "30符4翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南3局",
-          "delta": [
-            2000,
-            0,
-            0,
-            -2000
-          ],
-          "events": [
-            {
-              "winner": "鈴木大介",
-              "type": "ロン",
-              "points": 2000,
-              "yaku": "役牌 南・赤1",
-              "fu": "30符2翻"
+              "yaku": "リーチ・役牌 發・一発・ドラ1",
+              "fu": "40符4翻"
             }
           ]
         },
         {
           "kyoku": "南4局",
           "delta": [
-            2000,
-            -2000,
             0,
+            5200,
+            -5200,
             0
           ],
           "events": [
             {
-              "winner": "鈴木大介",
+              "winner": "下石戟",
               "type": "ロン",
-              "points": 2000,
-              "yaku": "タンヤオ・赤1",
-              "fu": "30符2翻"
+              "points": 5200,
+              "yaku": "リーチ・イーペーコー・赤1",
+              "fu": "40符3翻"
             }
           ]
         }
       ]
     },
     {
-      "id": "L001_S025_0049_02B",
+      "id": "L001_S025_0050_02B",
       "desk": 1,
       "no": 2,
       "players": [
         {
           "rank": 1,
-          "name": "鈴木 たろう",
+          "name": "渡辺 太",
           "team": "赤坂ドリブンズ",
           "img": "/wp/wp-content/uploads/2018/09/1.png",
-          "point": 62.7
+          "point": 70
         },
         {
           "rank": 2,
-          "name": "瀬戸熊 直樹",
-          "team": "TEAM RAIDEN / 雷電",
-          "img": "/wp/wp-content/uploads/2018/09/6.png",
-          "point": 11.6
+          "name": "中田 花奈",
+          "team": "BEAST X",
+          "img": "/wp/wp-content/uploads/2023/07/beast-2.png",
+          "point": 21.4
         },
         {
           "rank": 3,
-          "name": "東城 りお",
-          "team": "BEAST X",
-          "img": "/wp/wp-content/uploads/2023/07/beast-2.png",
-          "point": -23.5
+          "name": "白鳥 翔",
+          "team": "渋谷ABEMAS",
+          "img": "/wp/wp-content/uploads/2018/09/4.png",
+          "point": -30.3
         },
         {
           "rank": 4,
-          "name": "堀 慎吾",
-          "team": "KADOKAWAサクラナイツ",
-          "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
-          "point": -50.8
+          "name": "佐野 ひなこ",
+          "team": "セガサミーフェニックス",
+          "img": "/wp/wp-content/uploads/2018/09/5.png",
+          "point": -61.1
         }
       ],
-      "statsUrl": "https://mj-news.net/mleague/games/2026-12-07-b2",
+      "statsUrl": "https://mj-news.net/mleague/games/2026-12-08-b2",
       "seats": [
-        "瀬戸熊直樹",
-        "鈴木たろう",
-        "堀慎吾",
-        "東城りお"
+        "白鳥翔",
+        "渡辺太",
+        "中田花奈",
+        "佐野ひなこ"
       ],
       "hands": [
         {
           "kyoku": "東1局",
           "delta": [
+            7700,
             0,
-            0,
-            3900,
-            -3900
+            -7700,
+            0
           ],
           "events": [
             {
-              "winner": "堀慎吾",
+              "winner": "白鳥翔",
               "type": "ロン",
-              "points": 3900,
-              "yaku": "役牌 東・ドラ1・赤1",
-              "fu": "30符3翻"
+              "points": 7700,
+              "yaku": "リーチ・一発・裏1",
+              "fu": "40符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東1局1本場",
+          "delta": [
+            -6100,
+            -3100,
+            12300,
+            -3100
+          ],
+          "events": [
+            {
+              "winner": "中田花奈",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・ピンフ・タンヤオ・一発・赤1・裏1",
+              "fu": "20符7翻"
             }
           ]
         },
         {
           "kyoku": "東2局",
           "delta": [
-            8000,
-            0,
-            0,
-            -8000
+            -1300,
+            -2600,
+            5200,
+            -1300
           ],
           "events": [
             {
-              "winner": "瀬戸熊直樹",
-              "type": "ロン",
-              "points": 8000,
-              "yaku": "リーチ・ピンフ・一発・ドラ1",
-              "fu": "30符4翻"
+              "winner": "中田花奈",
+              "type": "ツモ",
+              "points": 5200,
+              "yaku": "役牌 發・ドラ1・赤1",
+              "fu": "40符3翻"
             }
           ]
         },
         {
           "kyoku": "東3局",
           "delta": [
-            -1300,
-            -1300,
-            -2600,
-            5200
-          ],
-          "events": [
-            {
-              "winner": "東城りお",
-              "type": "ツモ",
-              "points": 5200,
-              "yaku": "リーチ・ツモ・ピンフ・一発",
-              "fu": "20符4翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "東4局",
-          "delta": [
-            0,
-            6200,
-            -6200,
-            0
-          ],
-          "events": [
-            {
-              "winner": "鈴木たろう",
-              "type": "ロン",
-              "points": 5200,
-              "yaku": "リーチ・ドラ1・裏1",
-              "fu": "40符3翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南1局",
-          "delta": [
-            0,
-            -2000,
-            2000,
-            0
-          ],
-          "events": [
-            {
-              "winner": "堀慎吾",
-              "type": "ロン",
-              "points": 2000,
-              "yaku": "役牌 西・役牌 發",
-              "fu": "30符2翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南2局",
-          "delta": [
-            -1000,
             3000,
+            -1000,
             -1000,
             -1000
           ],
           "events": [
             {
               "type": "流局",
-              "tenpai": "鈴木たろう"
+              "tenpai": "白鳥翔"
+            }
+          ]
+        },
+        {
+          "kyoku": "東4局1本場",
+          "delta": [
+            2300,
+            0,
+            0,
+            -2300
+          ],
+          "events": [
+            {
+              "winner": "白鳥翔",
+              "type": "ロン",
+              "points": 2000,
+              "yaku": "タンヤオ・赤1",
+              "fu": "30符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局",
+          "delta": [
+            -6200,
+            6200,
+            0,
+            0
+          ],
+          "events": [
+            {
+              "winner": "渡辺太",
+              "type": "ロン",
+              "points": 5200,
+              "yaku": "リーチ・ドラ1・赤1",
+              "fu": "40符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南2局",
+          "delta": [
+            -5000,
+            13000,
+            -4000,
+            -4000
+          ],
+          "events": [
+            {
+              "winner": "渡辺太",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・イーペーコー・ドラ1",
+              "fu": "30符4翻"
             }
           ]
         },
         {
           "kyoku": "南2局1本場",
           "delta": [
-            0,
-            12300,
-            -12300,
-            0
+            5500,
+            -2700,
+            -1400,
+            -1400
           ],
           "events": [
             {
-              "winner": "鈴木たろう",
-              "type": "ロン",
-              "points": 12000,
-              "yaku": "リーチ・ピンフ・タンヤオ・裏1",
-              "fu": "30符4翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南2局2本場",
-          "delta": [
-            -3800,
-            9400,
-            -2800,
-            -2800
-          ],
-          "events": [
-            {
-              "winner": "鈴木たろう",
+              "winner": "白鳥翔",
               "type": "ツモ",
-              "points": 7800,
-              "yaku": "ツモ・ピンフ・タンヤオ・赤1",
-              "fu": "20符4翻"
-            }
-          ]
-        },
-        {
-          "kyoku": "南2局3本場",
-          "delta": [
-            9900,
-            -9900,
-            0,
-            0
-          ],
-          "events": [
-            {
-              "winner": "瀬戸熊直樹",
-              "type": "ロン",
-              "points": 8000,
-              "yaku": "タンヤオ・ドラ1・赤2",
-              "fu": "30符4翻"
+              "points": 5200,
+              "yaku": "リーチ・ツモ・ドラ1",
+              "fu": "40符3翻"
             }
           ]
         },
         {
           "kyoku": "南3局",
           "delta": [
-            0,
-            0,
-            -2000,
-            2000
+            500,
+            -1500,
+            500,
+            -1500
           ],
           "events": [
             {
-              "winner": "東城りお",
+              "type": "流局",
+              "tenpai": "白鳥翔・中田花奈"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局1本場",
+          "delta": [
+            -5200,
+            0,
+            7200,
+            0
+          ],
+          "events": [
+            {
+              "winner": "中田花奈",
               "type": "ロン",
-              "points": 2000,
-              "yaku": "リーチ・ピンフ",
-              "fu": "30符2翻"
+              "points": 3900,
+              "yaku": "リーチ・赤1",
+              "fu": "40符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局2本場",
+          "delta": [
+            -5200,
+            -4200,
+            13600,
+            -4200
+          ],
+          "events": [
+            {
+              "winner": "中田花奈",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・ドラ2",
+              "fu": "30符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局3本場",
+          "delta": [
+            -3300,
+            12900,
+            -6300,
+            -3300
+          ],
+          "events": [
+            {
+              "winner": "渡辺太",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "役牌 發・役牌 中・ホンイツ・ドラ1・赤1",
+              "fu": "40符6翻"
             }
           ]
         },
         {
           "kyoku": "南4局",
           "delta": [
-            -5200,
-            0,
-            5200,
-            0
+            -2000,
+            8000,
+            -2000,
+            -4000
           ],
           "events": [
             {
-              "winner": "堀慎吾",
-              "type": "ロン",
-              "points": 5200,
-              "yaku": "リーチ・ドラ2",
-              "fu": "40符3翻"
+              "winner": "渡辺太",
+              "type": "ツモ",
+              "points": 8000,
+              "yaku": "リーチ・ツモ・ピンフ・赤1・裏1",
+              "fu": "20符5翻"
             }
           ]
         }
@@ -1001,9 +1040,9 @@
   ],
   "teamDay": [
     {
-      "team": "EARTH JETS",
-      "img": "/wp/wp-content/uploads/2025/08/jets.png",
-      "points": 75.8,
+      "team": "U-NEXT Pirates",
+      "img": "/wp/wp-content/uploads/2018/09/pirates_500_500.png",
+      "points": 49,
       "games": 2,
       "tops": 1,
       "lasts": 0
@@ -1011,39 +1050,23 @@
     {
       "team": "BEAST X",
       "img": "/wp/wp-content/uploads/2023/07/beast-2.png",
-      "points": 41.7,
-      "games": 2,
-      "tops": 1,
-      "lasts": 0
-    },
-    {
-      "team": "TEAM RAIDEN / 雷電",
-      "img": "/wp/wp-content/uploads/2018/09/6.png",
-      "points": 30.8,
+      "points": 43.6,
       "games": 2,
       "tops": 0,
       "lasts": 0
     },
     {
-      "team": "KONAMI 麻雀格闘倶楽部",
-      "img": "/wp/wp-content/uploads/2018/09/konami.png",
-      "points": 5.9,
-      "games": 2,
-      "tops": 1,
-      "lasts": 1
-    },
-    {
       "team": "赤坂ドリブンズ",
       "img": "/wp/wp-content/uploads/2018/09/1.png",
-      "points": 1.9,
+      "points": 39.5,
       "games": 2,
       "tops": 1,
-      "lasts": 1
+      "lasts": 0
     },
     {
-      "team": "渋谷ABEMAS",
-      "img": "/wp/wp-content/uploads/2018/09/4.png",
-      "points": -8.1,
+      "team": "EARTH JETS",
+      "img": "/wp/wp-content/uploads/2025/08/jets.png",
+      "points": 16.8,
       "games": 2,
       "tops": 0,
       "lasts": 0
@@ -1051,48 +1074,64 @@
     {
       "team": "セガサミーフェニックス",
       "img": "/wp/wp-content/uploads/2018/09/5.png",
-      "points": -73.6,
+      "points": 3.3,
       "games": 2,
-      "tops": 0,
+      "tops": 1,
       "lasts": 1
     },
     {
       "team": "KADOKAWAサクラナイツ",
       "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
-      "points": -74.4,
+      "points": -3.8,
+      "games": 2,
+      "tops": 1,
+      "lasts": 1
+    },
+    {
+      "team": "EX風林火山",
+      "img": "/assets/media/img/common/furinkazan-square-20261101.png",
+      "points": -62,
+      "games": 2,
+      "tops": 0,
+      "lasts": 1
+    },
+    {
+      "team": "渋谷ABEMAS",
+      "img": "/wp/wp-content/uploads/2018/09/4.png",
+      "points": -86.4,
       "games": 2,
       "tops": 0,
       "lasts": 1
     }
   ],
   "dayMVP": {
-    "name": "HIRO 柴田",
-    "team": "EARTH JETS",
-    "img": "/wp/wp-content/uploads/2025/08/jets.png",
-    "point": 70.2
+    "name": "渡辺 太",
+    "team": "赤坂ドリブンズ",
+    "img": "/wp/wp-content/uploads/2018/09/1.png",
+    "point": 70
   },
   "standings": {
     "teams": [
       {
         "rank": 1,
-        "name": "KADOKAWAサクラナイツ",
-        "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
-        "points": 405.3,
+        "name": "赤坂ドリブンズ",
+        "img": "/wp/wp-content/uploads/2018/09/1.png",
+        "points": 415.4,
         "games": 76
       },
       {
         "rank": 2,
-        "name": "赤坂ドリブンズ",
-        "img": "/wp/wp-content/uploads/2018/09/1.png",
-        "points": 375.9,
-        "games": 74
+        "name": "KADOKAWAサクラナイツ",
+        "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
+        "points": 401.5,
+        "games": 78
       },
       {
         "rank": 3,
         "name": "セガサミーフェニックス",
         "img": "/wp/wp-content/uploads/2018/09/5.png",
-        "points": 274,
-        "games": 74
+        "points": 277.3,
+        "games": 76
       },
       {
         "rank": 4,
@@ -1105,8 +1144,8 @@
         "rank": 5,
         "name": "EARTH JETS",
         "img": "/wp/wp-content/uploads/2025/08/jets.png",
-        "points": 116.3,
-        "games": 76
+        "points": 133.1,
+        "games": 78
       },
       {
         "rank": 6,
@@ -1119,29 +1158,29 @@
         "rank": 7,
         "name": "U-NEXT Pirates",
         "img": "/wp/wp-content/uploads/2018/09/pirates_500_500.png",
-        "points": -155.6,
-        "games": 74
+        "points": -106.6,
+        "games": 76
       },
       {
         "rank": 8,
         "name": "EX風林火山",
         "img": "/assets/media/img/common/furinkazan-square-20261101.png",
-        "points": -172.2,
-        "games": 74
+        "points": -234.2,
+        "games": 76
       },
       {
         "rank": 9,
         "name": "BEAST X",
         "img": "/wp/wp-content/uploads/2023/07/beast-2.png",
-        "points": -362.4,
-        "games": 76
+        "points": -318.8,
+        "games": 78
       },
       {
         "rank": 10,
         "name": "渋谷ABEMAS",
         "img": "/wp/wp-content/uploads/2018/09/4.png",
-        "points": -614,
-        "games": 76
+        "points": -700.4,
+        "games": 78
       }
     ],
     "players": [
@@ -1171,21 +1210,21 @@
         "name": "渡辺 太",
         "team": "赤坂ドリブンズ",
         "img": "/wp/wp-content/uploads/2018/09/1.png",
-        "points": 321.1
+        "points": 391.1
       },
       {
         "rank": 5,
+        "name": "醍醐 大",
+        "team": "セガサミーフェニックス",
+        "img": "/wp/wp-content/uploads/2018/09/5.png",
+        "points": 339.4
+      },
+      {
+        "rank": 6,
         "name": "勝又 健志",
         "team": "EX風林火山",
         "img": "/assets/media/img/common/furinkazan-square-20261101.png",
         "points": 319.1
-      },
-      {
-        "rank": 6,
-        "name": "醍醐 大",
-        "team": "セガサミーフェニックス",
-        "img": "/wp/wp-content/uploads/2018/09/5.png",
-        "points": 275
       },
       {
         "rank": 7,
@@ -1196,31 +1235,31 @@
       },
       {
         "rank": 8,
-        "name": "岡田 紗佳",
-        "team": "KADOKAWAサクラナイツ",
-        "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
-        "points": 212.8
-      },
-      {
-        "rank": 9,
-        "name": "佐野 ひなこ",
-        "team": "セガサミーフェニックス",
-        "img": "/wp/wp-content/uploads/2018/09/5.png",
-        "points": 207.1
-      },
-      {
-        "rank": 10,
         "name": "仲林 圭",
         "team": "U-NEXT Pirates",
         "img": "/wp/wp-content/uploads/2018/09/pirates_500_500.png",
-        "points": 138.3
+        "points": 203.1
       },
       {
-        "rank": 11,
+        "rank": 9,
         "name": "堀 慎吾",
         "team": "KADOKAWAサクラナイツ",
         "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
-        "points": 133.4
+        "points": 183
+      },
+      {
+        "rank": 10,
+        "name": "岡田 紗佳",
+        "team": "KADOKAWAサクラナイツ",
+        "img": "/wp/wp-content/uploads/2019/09/a11b4bb3ba448d1fa402ac3dc62cc91f.png",
+        "points": 159.4
+      },
+      {
+        "rank": 11,
+        "name": "佐野 ひなこ",
+        "team": "セガサミーフェニックス",
+        "img": "/wp/wp-content/uploads/2018/09/5.png",
+        "points": 146
       },
       {
         "rank": 12,
@@ -1245,24 +1284,24 @@
       },
       {
         "rank": 15,
-        "name": "浅見 真紀",
-        "team": "赤坂ドリブンズ",
-        "img": "/wp/wp-content/uploads/2018/09/1.png",
-        "points": 45.1
-      },
-      {
-        "rank": 16,
         "name": "東城 りお",
         "team": "BEAST X",
         "img": "/wp/wp-content/uploads/2023/07/beast-2.png",
         "points": 41
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "佐々木 寿人",
         "team": "KONAMI 麻雀格闘倶楽部",
         "img": "/wp/wp-content/uploads/2018/09/konami.png",
         "points": 38.2
+      },
+      {
+        "rank": 17,
+        "name": "浅見 真紀",
+        "team": "赤坂ドリブンズ",
+        "img": "/wp/wp-content/uploads/2018/09/1.png",
+        "points": 14.6
       },
       {
         "rank": 18,
@@ -1276,7 +1315,7 @@
         "name": "逢川 恵夢",
         "team": "EARTH JETS",
         "img": "/wp/wp-content/uploads/2025/08/jets.png",
-        "points": -27.7
+        "points": -17.3
       },
       {
         "rank": 20,
@@ -1301,38 +1340,38 @@
       },
       {
         "rank": 23,
-        "name": "多井 隆晴",
-        "team": "渋谷ABEMAS",
-        "img": "/wp/wp-content/uploads/2018/09/4.png",
-        "points": -58
-      },
-      {
-        "rank": 24,
-        "name": "二階堂 亜樹",
-        "team": "EX風林火山",
-        "img": "/assets/media/img/common/furinkazan-square-20261101.png",
-        "points": -63.1
-      },
-      {
-        "rank": 25,
         "name": "朝倉 康心",
         "team": "U-NEXT Pirates",
         "img": "/wp/wp-content/uploads/2018/09/pirates_500_500.png",
         "points": -64.2
       },
       {
-        "rank": 26,
+        "rank": 24,
         "name": "三浦 智博",
         "team": "EARTH JETS",
         "img": "/wp/wp-content/uploads/2025/08/jets.png",
-        "points": -82.3
+        "points": -75.9
       },
       {
-        "rank": 27,
+        "rank": 25,
+        "name": "二階堂 亜樹",
+        "team": "EX風林火山",
+        "img": "/assets/media/img/common/furinkazan-square-20261101.png",
+        "points": -84.9
+      },
+      {
+        "rank": 26,
         "name": "園田 賢",
         "team": "赤坂ドリブンズ",
         "img": "/wp/wp-content/uploads/2018/09/1.png",
         "points": -100.3
+      },
+      {
+        "rank": 27,
+        "name": "多井 隆晴",
+        "team": "渋谷ABEMAS",
+        "img": "/wp/wp-content/uploads/2018/09/4.png",
+        "points": -114.1
       },
       {
         "rank": 28,
@@ -1357,17 +1396,17 @@
       },
       {
         "rank": 31,
-        "name": "瑞原 明奈",
-        "team": "U-NEXT Pirates",
-        "img": "/wp/wp-content/uploads/2018/09/pirates_500_500.png",
-        "points": -180.6
-      },
-      {
-        "rank": 32,
         "name": "石井 一馬",
         "team": "EARTH JETS",
         "img": "/wp/wp-content/uploads/2025/08/jets.png",
         "points": -195.1
+      },
+      {
+        "rank": 32,
+        "name": "瑞原 明奈",
+        "team": "U-NEXT Pirates",
+        "img": "/wp/wp-content/uploads/2018/09/pirates_500_500.png",
+        "points": -196.4
       },
       {
         "rank": 33,
@@ -1378,45 +1417,45 @@
       },
       {
         "rank": 34,
-        "name": "白鳥 翔",
-        "team": "渋谷ABEMAS",
-        "img": "/wp/wp-content/uploads/2018/09/4.png",
-        "points": -224.8
-      },
-      {
-        "rank": 35,
         "name": "下石 戟",
         "team": "BEAST X",
         "img": "/wp/wp-content/uploads/2023/07/beast-2.png",
-        "points": -242.2
+        "points": -220
       },
       {
-        "rank": 36,
+        "rank": 35,
         "name": "黒沢 咲",
         "team": "TEAM RAIDEN / 雷電",
         "img": "/wp/wp-content/uploads/2018/09/6.png",
         "points": -246.1
       },
       {
-        "rank": 37,
+        "rank": 36,
         "name": "中田 花奈",
         "team": "BEAST X",
         "img": "/wp/wp-content/uploads/2023/07/beast-2.png",
-        "points": -268.5
+        "points": -247.1
+      },
+      {
+        "rank": 37,
+        "name": "白鳥 翔",
+        "team": "渋谷ABEMAS",
+        "img": "/wp/wp-content/uploads/2018/09/4.png",
+        "points": -255.1
       },
       {
         "rank": 38,
-        "name": "永井 孝典",
-        "team": "EX風林火山",
-        "img": "/assets/media/img/common/furinkazan-square-20261101.png",
-        "points": -277.9
-      },
-      {
-        "rank": 39,
         "name": "日向 藍子",
         "team": "渋谷ABEMAS",
         "img": "/wp/wp-content/uploads/2018/09/4.png",
         "points": -295.9
+      },
+      {
+        "rank": 39,
+        "name": "永井 孝典",
+        "team": "EX風林火山",
+        "img": "/assets/media/img/common/furinkazan-square-20261101.png",
+        "points": -318.1
       },
       {
         "rank": 40,
