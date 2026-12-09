@@ -112,9 +112,9 @@ title: M-League 前日战绩
   dateEl.textContent = `数据时间：${d.fetchedAt ? d.fetchedAt.slice(0, 16).replace("T", " ") : "-"} UTC`;
 
   const fmt = (n) => (n > 0 ? "+" + n : String(n));
-  // 队标小图（m-league.jp 相对路径转绝对 URL，加载失败时隐藏）
+  // 队标小图（本地镜像优先，旧数据外链 m-league.jp，加载失败时隐藏）
   const badge = (img) => img
-    ? `<img class="ml-badge" src="https://m-league.jp${esc(img)}" alt="" loading="lazy" onerror="this.style.display='none'">`
+    ? `<img class="ml-badge" src="${/^assets\//.test(img) ? esc(img) : "https://m-league.jp" + esc(img)}" alt="" loading="lazy" onerror="this.style.display='none'">`
     : "";
   let html = `<div class="ml-sub">${esc(d.date)}（日本时间）${d.hasGames ? ` · 共${d.gamesCount}試合` : ""}</div>`;
 

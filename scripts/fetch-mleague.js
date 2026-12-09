@@ -4,6 +4,7 @@
 //   https://m-league.jp/api/mleague/data?kind=ranking  最新队伍/个人总排名
 // 有比赛时统计当日结果，写入 mleague.json 供页面展示；无比赛时 hasGames=false。
 const fs = require('fs');
+const path = require('path');
 
 const API = 'https://m-league.jp/api/mleague/data?kind=';
 const JST = 9 * 3600 * 1000; // 日本时间 UTC+9
@@ -12,6 +13,38 @@ const JST = 9 * 3600 * 1000; // 日本时间 UTC+9
 const jstDate = (iso) => new Date(new Date(iso).getTime() + JST).toISOString().slice(0, 10);
 
 const round1 = (n) => Math.round(n * 10) / 10;
+
+// ---------- 队标本地镜像 ----------
+// M-League 图标外链响应 cache-control:max-age=0，且偶发加载失败会导致图标不显示。
+// 抓取时把队标下载到仓库本地（同源、可缓存），JSON 里改存相对路径。
+const ASSET_DIR = 'assets/mleague';
+const localAssetPath = (remotePath) =>
+  `${ASSET_DIR}/${remotePath.replace(/^\/+/, '').replace(/[^a-zA-Z0-9._-]+/g, '_')}`;
+
+async function mirrorTeamImages(remotePaths) {
+  const map = {};
+  fs.mkdirSync(ASSET_DIR, { recursive: true });
+  for (const remotePath of remotePaths) {
+    if (!remotePath || !remotePath.startsWith('/')) continue;
+    const local = localAssetPath(remotePath);
+    const dest = path.join(process.cwd(), local);
+    if (fs.existsSync(dest) && fs.statSync(dest).size > 0) {
+      map[remotePath] = local; // 已下载过则跳过
+      continue;
+    }
+    try {
+      const res = await fetch(`https://m-league.jp${remotePath}`, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (!buf.length) throw new Error('空文件');
+      fs.writeFileSync(dest, buf);
+      map[remotePath] = local;
+    } catch (e) {
+      console.log(`队标下载失败 ${remotePath}：${e.message}（保留外链）`);
+    }
+  }
+  return map;
+}
 
 async function getJSON(kind) {
   const res = await fetch(API + kind, { headers: { 'User-Agent': 'Mozilla/5.0' } });
@@ -219,6 +252,18 @@ async function attachPerHand(games, date) {
       }),
     },
   };
+
+  // 队标镜像到仓库本地（同源、可缓存），下载失败的保留外链
+  const imgPaths = new Set();
+  for (const g of games.games || []) for (const p of g.players || []) if (p.teamImage) imgPaths.add(p.teamImage);
+  for (const t of r.teams || []) if (t.image) imgPaths.add(t.image);
+  const imgMap = await mirrorTeamImages(imgPaths);
+  const toLocal = (img) => (img && imgMap[img]) || img;
+  for (const g of out.games) for (const p of g.players) p.img = toLocal(p.img);
+  for (const t of out.teamDay) t.img = toLocal(t.img);
+  if (out.dayMVP) out.dayMVP.img = toLocal(out.dayMVP.img);
+  for (const t of out.standings.teams) t.img = toLocal(t.img);
+  for (const p of out.standings.players) p.img = toLocal(p.img);
 
   // 内容与已存数据完全一致（忽略 fetchedAt 时间戳）时不写文件，
   // 避免 CI 每次运行都产生无变化的提交
