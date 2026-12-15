@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T02:37:58.928Z",
+  "fetchedAt": "2026-12-15T12:50:56.366Z",
   "date": "2026-12-14",
   "hasGames": true,
   "gamesCount": 4,
@@ -1030,35 +1030,35 @@
         "name": "赤坂ドリブンズ",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_1.png",
         "points": 496.4,
-        "games": 82
+        "games": 83
       },
       {
         "rank": 2,
         "name": "KADOKAWAサクラナイツ",
         "img": "assets/mleague/wp_wp-content_uploads_2019_09_a11b4bb3ba448d1fa402ac3dc62cc91f.png",
         "points": 390.7,
-        "games": 82
+        "games": 83
       },
       {
         "rank": 3,
         "name": "セガサミーフェニックス",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_5.png",
-        "points": 235.9,
-        "games": 82
+        "points": 215.3,
+        "games": 84
       },
       {
         "rank": 4,
         "name": "TEAM RAIDEN / 雷電",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_6.png",
         "points": 116.1,
-        "games": 80
+        "games": 81
       },
       {
         "rank": 5,
         "name": "EARTH JETS",
         "img": "assets/mleague/wp_wp-content_uploads_2025_08_jets.png",
-        "points": 98,
-        "games": 82
+        "points": 48.5,
+        "games": 84
       },
       {
         "rank": 6,
@@ -1078,22 +1078,22 @@
         "rank": 8,
         "name": "EX風林火山",
         "img": "assets/mleague/assets_media_img_common_furinkazan-square-20261101.png",
-        "points": -185.4,
-        "games": 80
+        "points": -175.6,
+        "games": 82
       },
       {
         "rank": 9,
         "name": "BEAST X",
         "img": "assets/mleague/wp_wp-content_uploads_2023_07_beast-2.png",
-        "points": -395.9,
-        "games": 82
+        "points": -335.6,
+        "games": 84
       },
       {
         "rank": 10,
         "name": "渋谷ABEMAS",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_4.png",
         "points": -590.7,
-        "games": 82
+        "games": 83
       }
     ],
     "players": [
@@ -1110,28 +1110,17 @@
       },
       {
         "rank": 2,
-        "name": "HIRO 柴田",
-        "team": "EARTH JETS",
-        "img": "assets/mleague/wp_wp-content_uploads_2025_08_jets.png",
-        "points": 468.1,
-        "first": 11,
-        "second": 5,
-        "third": 8,
-        "fourth": 2
-      },
-      {
-        "rank": 3,
         "name": "渡辺 太",
         "team": "赤坂ドリブンズ",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_1.png",
         "points": 450.4,
         "first": 12,
-        "second": 4,
+        "second": 5,
         "third": 2,
         "fourth": 5
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "瀬戸熊 直樹",
         "team": "TEAM RAIDEN / 雷電",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_6.png",
@@ -1142,12 +1131,23 @@
         "fourth": 1
       },
       {
+        "rank": 4,
+        "name": "HIRO 柴田",
+        "team": "EARTH JETS",
+        "img": "assets/mleague/wp_wp-content_uploads_2025_08_jets.png",
+        "points": 418.6,
+        "first": 11,
+        "second": 5,
+        "third": 8,
+        "fourth": 3
+      },
+      {
         "rank": 5,
         "name": "勝又 健志",
         "team": "EX風林火山",
         "img": "assets/mleague/assets_media_img_common_furinkazan-square-20261101.png",
         "points": 317.2,
-        "first": 7,
+        "first": 8,
         "second": 8,
         "third": 6,
         "fourth": 2
@@ -1168,10 +1168,10 @@
         "name": "醍醐 大",
         "team": "セガサミーフェニックス",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_5.png",
-        "points": 262.1,
+        "points": 241.5,
         "first": 7,
         "second": 8,
-        "third": 6,
+        "third": 7,
         "fourth": 3
       },
       {
@@ -1198,6 +1198,17 @@
       },
       {
         "rank": 10,
+        "name": "鈴木 大介",
+        "team": "BEAST X",
+        "img": "assets/mleague/wp_wp-content_uploads_2023_07_beast-2.png",
+        "points": 160.2,
+        "first": 6,
+        "second": 5,
+        "third": 6,
+        "fourth": 4
+      },
+      {
+        "rank": 11,
         "name": "岡田 紗佳",
         "team": "KADOKAWAサクラナイツ",
         "img": "assets/mleague/wp_wp-content_uploads_2019_09_a11b4bb3ba448d1fa402ac3dc62cc91f.png",
@@ -1205,10 +1216,10 @@
         "first": 9,
         "second": 1,
         "third": 1,
-        "fourth": 7
+        "fourth": 8
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "仲林 圭",
         "team": "U-NEXT Pirates",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_pirates_500_500.png",
@@ -1219,7 +1230,7 @@
         "fourth": 5
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "鈴木 たろう",
         "team": "赤坂ドリブンズ",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_1.png",
@@ -1227,17 +1238,6 @@
         "first": 7,
         "second": 3,
         "third": 7,
-        "fourth": 4
-      },
-      {
-        "rank": 13,
-        "name": "鈴木 大介",
-        "team": "BEAST X",
-        "img": "assets/mleague/wp_wp-content_uploads_2023_07_beast-2.png",
-        "points": 99.9,
-        "first": 5,
-        "second": 5,
-        "third": 6,
         "fourth": 4
       },
       {
@@ -1346,7 +1346,7 @@
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_5.png",
         "points": -74.9,
         "first": 4,
-        "second": 4,
+        "second": 5,
         "third": 6,
         "fourth": 5
       },
@@ -1359,7 +1359,7 @@
         "first": 3,
         "second": 5,
         "third": 4,
-        "fourth": 4
+        "fourth": 5
       },
       {
         "rank": 25,
@@ -1399,9 +1399,9 @@
         "name": "内川 幸太郎",
         "team": "EX風林火山",
         "img": "assets/mleague/assets_media_img_common_furinkazan-square-20261101.png",
-        "points": -99.6,
+        "points": -89.8,
         "first": 4,
-        "second": 6,
+        "second": 7,
         "third": 4,
         "fourth": 6
       },
@@ -1413,7 +1413,7 @@
         "points": -114.1,
         "first": 5,
         "second": 3,
-        "third": 9,
+        "third": 10,
         "fourth": 6
       },
       {
@@ -1457,7 +1457,7 @@
         "points": -218.3,
         "first": 3,
         "second": 7,
-        "third": 3,
+        "third": 4,
         "fourth": 8
       },
       {
@@ -1532,7 +1532,7 @@
         "team": "TEAM RAIDEN / 雷電",
         "img": "assets/mleague/wp_wp-content_uploads_2018_09_6.png",
         "points": -583,
-        "first": 0,
+        "first": 1,
         "second": 5,
         "third": 3,
         "fourth": 10
