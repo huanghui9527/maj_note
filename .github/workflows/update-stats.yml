@@ -30,12 +30,15 @@ jobs:
           npx playwright install --with-deps chromium >/dev/null 2>&1
 
       - name: Fetch stats
+        continue-on-error: true   # 牌谱屋反爬失败时不要阻断 M-League 战绩更新
         run: node scripts/fetch-stats.js
 
       - name: Fetch M-League yesterday results
+        continue-on-error: true
         run: node scripts/fetch-mleague.js
 
       - name: Commit and push if changed
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

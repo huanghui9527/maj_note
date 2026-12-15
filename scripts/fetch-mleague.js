@@ -156,14 +156,23 @@ async function attachPerHand(games, date) {
   const games = await getJSON('games');
   const ranking = await getJSON('ranking');
 
-  // 日本时间的“昨天”
-  const yesterday = new Date(Date.now() + JST - 86400000).toISOString().slice(0, 10);
-
-  // 目标日：上次数据落后于昨天（GitHub 调度器丢弃定时任务导致漏抓）时，
-  // 逐日补抓最旧的缺口日，避免某天数据被永久跳过；其余情况抓昨天
+  // 目标日：取最近一个“当天所有比赛都已结束”的日本时间日期。
+  // 不能只固定抓“昨天”，也不能逐日追赶缺口——M-League 有连续无比赛的日子
+  // （例如 12-12、12-13），逐日推进会让页面停在没有比赛的日期上，
+  // 真正有结果的最近一天迟迟不刷新。
   const stored = fs.existsSync('mleague.json') ? JSON.parse(fs.readFileSync('mleague.json', 'utf8')) : null;
-  const nextDay = (d) => new Date(new Date(d + 'T00:00:00Z').getTime() + 86400000).toISOString().slice(0, 10);
-  const target = stored && stored.date && stored.date < yesterday ? nextDay(stored.date) : yesterday;
+  const byDate = {};
+  for (const g of games.games || []) {
+    if (!g.date) continue;
+    const d = jstDate(g.date);
+    (byDate[d] ||= []).push(g);
+  }
+  const completeDates = Object.keys(byDate)
+    .filter((d) => byDate[d].length && byDate[d].every((g) => g.complete))
+    .sort();
+  const target =
+    completeDates[completeDates.length - 1] ||
+    new Date(Date.now() + JST).toISOString().slice(0, 10);
 
   const dayGames = (games.games || [])
     .filter((g) => g.complete && g.date && jstDate(g.date) === target)

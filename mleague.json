@@ -1,11 +1,1028 @@
 {
-  "fetchedAt": "2026-12-14T14:33:54.404Z",
-  "date": "2026-12-13",
-  "hasGames": false,
-  "gamesCount": 0,
-  "games": [],
-  "teamDay": [],
-  "dayMVP": null,
+  "fetchedAt": "2026-12-15T02:37:58.928Z",
+  "date": "2026-12-14",
+  "hasGames": true,
+  "gamesCount": 4,
+  "games": [
+    {
+      "id": "L001_S025_0053_01A",
+      "desk": 0,
+      "no": 1,
+      "players": [
+        {
+          "rank": 1,
+          "name": "滝沢 和典",
+          "team": "KONAMI 麻雀格闘倶楽部",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_konami.png",
+          "point": 59
+        },
+        {
+          "rank": 2,
+          "name": "尻無濱 航",
+          "team": "KADOKAWAサクラナイツ",
+          "img": "assets/mleague/wp_wp-content_uploads_2019_09_a11b4bb3ba448d1fa402ac3dc62cc91f.png",
+          "point": 14.6
+        },
+        {
+          "rank": 3,
+          "name": "鈴木 大介",
+          "team": "BEAST X",
+          "img": "assets/mleague/wp_wp-content_uploads_2023_07_beast-2.png",
+          "point": -7.4
+        },
+        {
+          "rank": 4,
+          "name": "醍醐 大",
+          "team": "セガサミーフェニックス",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_5.png",
+          "point": -66.2
+        }
+      ],
+      "statsUrl": "https://mj-news.net/mleague/games/2026-12-14-a1",
+      "seats": [
+        "醍醐大",
+        "鈴木大介",
+        "尻無濱航",
+        "滝沢和典"
+      ],
+      "hands": [
+        {
+          "kyoku": "東1局",
+          "delta": [
+            -16000,
+            -1000,
+            0,
+            17000
+          ],
+          "events": [
+            {
+              "winner": "滝沢和典",
+              "type": "ロン",
+              "points": 16000,
+              "yaku": "リーチ・チートイツ・ホンイツ・裏2",
+              "fu": "25符8翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東2局",
+          "delta": [
+            500,
+            -1500,
+            1500,
+            -1500
+          ],
+          "events": [
+            {
+              "type": "流局",
+              "tenpai": "醍醐大・尻無濱航"
+            }
+          ]
+        },
+        {
+          "kyoku": "東3局1本場",
+          "delta": [
+            -4100,
+            -4100,
+            13300,
+            -4100
+          ],
+          "events": [
+            {
+              "winner": "尻無濱航",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・ドラ2・赤1",
+              "fu": "30符5翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東3局2本場",
+          "delta": [
+            -2200,
+            8600,
+            -4200,
+            -2200
+          ],
+          "events": [
+            {
+              "winner": "鈴木大介",
+              "type": "ツモ",
+              "points": 8000,
+              "yaku": "リーチ・ツモ・裏2",
+              "fu": "30符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東4局",
+          "delta": [
+            -3000,
+            9000,
+            -2000,
+            -4000
+          ],
+          "events": [
+            {
+              "winner": "鈴木大介",
+              "type": "ツモ",
+              "points": 8000,
+              "yaku": "リーチ・ツモ・赤1・裏1",
+              "fu": "30符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局",
+          "delta": [
+            -9000,
+            0,
+            0,
+            9000
+          ],
+          "events": [
+            {
+              "winner": "滝沢和典",
+              "type": "ロン",
+              "points": 8000,
+              "yaku": "ホンイツ・赤1",
+              "fu": "40符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南2局",
+          "delta": [
+            -1000,
+            -1000,
+            -1000,
+            2000
+          ],
+          "events": [
+            {
+              "type": "流局",
+              "tenpai": "滝沢和典"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局1本場",
+          "delta": [
+            0,
+            -4200,
+            5200,
+            0
+          ],
+          "events": [
+            {
+              "winner": "尻無濱航",
+              "type": "ロン",
+              "points": 3900,
+              "yaku": "リーチ・ドラ1",
+              "fu": "40符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局2本場",
+          "delta": [
+            4600,
+            -1200,
+            -2200,
+            -1200
+          ],
+          "events": [
+            {
+              "winner": "醍醐大",
+              "type": "ツモ",
+              "points": 4000,
+              "yaku": "リーチ・ツモ・赤1",
+              "fu": "30符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南4局",
+          "delta": [
+            -1000,
+            3000,
+            -1000,
+            -1000
+          ],
+          "events": [
+            {
+              "type": "流局",
+              "tenpai": "鈴木大介"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L001_S025_0053_02A",
+      "desk": 0,
+      "no": 2,
+      "players": [
+        {
+          "rank": 1,
+          "name": "堀 慎吾",
+          "team": "KADOKAWAサクラナイツ",
+          "img": "assets/mleague/wp_wp-content_uploads_2019_09_a11b4bb3ba448d1fa402ac3dc62cc91f.png",
+          "point": 55.8
+        },
+        {
+          "rank": 2,
+          "name": "高宮 まり",
+          "team": "KONAMI 麻雀格闘倶楽部",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_konami.png",
+          "point": 8.8
+        },
+        {
+          "rank": 3,
+          "name": "佐野 ひなこ",
+          "team": "セガサミーフェニックス",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_5.png",
+          "point": -17.5
+        },
+        {
+          "rank": 4,
+          "name": "中田 花奈",
+          "team": "BEAST X",
+          "img": "assets/mleague/wp_wp-content_uploads_2023_07_beast-2.png",
+          "point": -47.1
+        }
+      ],
+      "statsUrl": "https://mj-news.net/mleague/games/2026-12-14-a2",
+      "seats": [
+        "高宮まり",
+        "佐野ひなこ",
+        "堀慎吾",
+        "中田花奈"
+      ],
+      "hands": [
+        {
+          "kyoku": "東1局",
+          "delta": [
+            -1000,
+            -500,
+            2000,
+            -500
+          ],
+          "events": [
+            {
+              "winner": "堀慎吾",
+              "type": "ツモ",
+              "points": 2000,
+              "yaku": "タンヤオ・赤1",
+              "fu": "30符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東2局",
+          "delta": [
+            -1300,
+            4900,
+            -1300,
+            -2300
+          ],
+          "events": [
+            {
+              "winner": "佐野ひなこ",
+              "type": "ツモ",
+              "points": 3900,
+              "yaku": "リーチ・ツモ・ピンフ",
+              "fu": "20符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東2局1本場",
+          "delta": [
+            0,
+            0,
+            8300,
+            -8300
+          ],
+          "events": [
+            {
+              "winner": "堀慎吾",
+              "type": "ロン",
+              "points": 8000,
+              "yaku": "ピンフ・タンヤオ・赤2",
+              "fu": "30符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東3局",
+          "delta": [
+            8000,
+            -8000,
+            0,
+            0
+          ],
+          "events": [
+            {
+              "winner": "高宮まり",
+              "type": "ロン",
+              "points": 8000,
+              "yaku": "リーチ・ピンフ・赤1・裏1",
+              "fu": "30符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東4局",
+          "delta": [
+            2000,
+            -500,
+            -500,
+            -1000
+          ],
+          "events": [
+            {
+              "winner": "高宮まり",
+              "type": "ツモ",
+              "points": 2000,
+              "yaku": "リーチ・ツモ",
+              "fu": "30符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局",
+          "delta": [
+            -3900,
+            3900,
+            0,
+            0
+          ],
+          "events": [
+            {
+              "winner": "佐野ひなこ",
+              "type": "ロン",
+              "points": 3900,
+              "yaku": "リーチ・ピンフ・一発",
+              "fu": "30符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南2局",
+          "delta": [
+            0,
+            -1300,
+            1300,
+            0
+          ],
+          "events": [
+            {
+              "winner": "堀慎吾",
+              "type": "ロン",
+              "points": 1300,
+              "yaku": "チャンタ",
+              "fu": "40符1翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局",
+          "delta": [
+            2000,
+            0,
+            -2000,
+            0
+          ],
+          "events": [
+            {
+              "winner": "高宮まり",
+              "type": "ロン",
+              "points": 2000,
+              "yaku": "役牌 發・役牌 中",
+              "fu": "30符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南4局",
+          "delta": [
+            -2000,
+            -1000,
+            3000,
+            0
+          ],
+          "events": [
+            {
+              "winner": "堀慎吾",
+              "type": "ロン",
+              "points": 2000,
+              "yaku": "ホンイツ",
+              "fu": "30符2翻"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L001_S025_0053_01B",
+      "desk": 1,
+      "no": 1,
+      "players": [
+        {
+          "rank": 1,
+          "name": "HIRO 柴田",
+          "team": "EARTH JETS",
+          "img": "assets/mleague/wp_wp-content_uploads_2025_08_jets.png",
+          "point": 61.1
+        },
+        {
+          "rank": 2,
+          "name": "鈴木 たろう",
+          "team": "赤坂ドリブンズ",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_1.png",
+          "point": 9.7
+        },
+        {
+          "rank": 3,
+          "name": "瑞原 明奈",
+          "team": "U-NEXT Pirates",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_pirates_500_500.png",
+          "point": -23.7
+        },
+        {
+          "rank": 4,
+          "name": "日向 藍子",
+          "team": "渋谷ABEMAS",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_4.png",
+          "point": -47.1
+        }
+      ],
+      "statsUrl": "https://mj-news.net/mleague/games/2026-12-14-b1",
+      "seats": [
+        "瑞原明奈",
+        "鈴木たろう",
+        "日向藍子",
+        "HIRO柴田"
+      ],
+      "hands": [
+        {
+          "kyoku": "東1局",
+          "delta": [
+            -5000,
+            9000,
+            -2000,
+            -2000
+          ],
+          "events": [
+            {
+              "winner": "鈴木たろう",
+              "type": "ツモ",
+              "points": 8000,
+              "yaku": "リーチ・ツモ・役牌 東・ドラ1・赤1",
+              "fu": "60符5翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東2局",
+          "delta": [
+            0,
+            -8000,
+            8000,
+            0
+          ],
+          "events": [
+            {
+              "winner": "日向藍子",
+              "type": "ロン",
+              "points": 8000,
+              "yaku": "ピンフ・ドラ3・赤1",
+              "fu": "30符5翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東3局",
+          "delta": [
+            -3000,
+            13000,
+            -6000,
+            -4000
+          ],
+          "events": [
+            {
+              "winner": "鈴木たろう",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・タンヤオ・一発・ドラ2・赤1",
+              "fu": "30符7翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東4局",
+          "delta": [
+            0,
+            -2000,
+            2000,
+            0
+          ],
+          "events": [
+            {
+              "winner": "日向藍子",
+              "type": "ロン",
+              "points": 2000,
+              "yaku": "役牌 發・赤1",
+              "fu": "30符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局",
+          "delta": [
+            2000,
+            -1000,
+            -1000,
+            -1000
+          ],
+          "events": [
+            {
+              "type": "流局",
+              "tenpai": "瑞原明奈"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局1本場",
+          "delta": [
+            -5100,
+            -2100,
+            -2100,
+            10300
+          ],
+          "events": [
+            {
+              "winner": "HIRO柴田",
+              "type": "ツモ",
+              "points": 8000,
+              "yaku": "リーチ・ツモ・ドラ1・赤1",
+              "fu": "30符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南2局",
+          "delta": [
+            -4000,
+            12000,
+            -4000,
+            -4000
+          ],
+          "events": [
+            {
+              "winner": "鈴木たろう",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・ドラ1・赤1",
+              "fu": "30符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南2局1本場",
+          "delta": [
+            0,
+            -8300,
+            0,
+            8300
+          ],
+          "events": [
+            {
+              "winner": "HIRO柴田",
+              "type": "ロン",
+              "points": 8000,
+              "yaku": "イーペーコー・ドラ3",
+              "fu": "40符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局",
+          "delta": [
+            -3900,
+            0,
+            3900,
+            0
+          ],
+          "events": [
+            {
+              "winner": "日向藍子",
+              "type": "ロン",
+              "points": 3900,
+              "yaku": "リーチ・赤1",
+              "fu": "40符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局1本場",
+          "delta": [
+            12300,
+            -3100,
+            -6100,
+            -3100
+          ],
+          "events": [
+            {
+              "winner": "瑞原明奈",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・タンヤオ・ドラ2・裏1",
+              "fu": "30符6翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南4局",
+          "delta": [
+            -5000,
+            -4000,
+            -4000,
+            13000
+          ],
+          "events": [
+            {
+              "winner": "HIRO柴田",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "タンヤオ・ドラ1・赤3",
+              "fu": "30符5翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南4局1本場",
+          "delta": [
+            3000,
+            -800,
+            -800,
+            -1400
+          ],
+          "events": [
+            {
+              "winner": "瑞原明奈",
+              "type": "ツモ",
+              "points": 2700,
+              "yaku": "ツモ・ピンフ・ドラ1",
+              "fu": "20符3翻"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L001_S025_0053_02B",
+      "desk": 1,
+      "no": 2,
+      "players": [
+        {
+          "rank": 1,
+          "name": "白鳥 翔",
+          "team": "渋谷ABEMAS",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_4.png",
+          "point": 65.9
+        },
+        {
+          "rank": 2,
+          "name": "朝倉 康心",
+          "team": "U-NEXT Pirates",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_pirates_500_500.png",
+          "point": 10.8
+        },
+        {
+          "rank": 3,
+          "name": "石井 一馬",
+          "team": "EARTH JETS",
+          "img": "assets/mleague/wp_wp-content_uploads_2025_08_jets.png",
+          "point": -17.4
+        },
+        {
+          "rank": 4,
+          "name": "浅見 真紀",
+          "team": "赤坂ドリブンズ",
+          "img": "assets/mleague/wp_wp-content_uploads_2018_09_1.png",
+          "point": -59.3
+        }
+      ],
+      "statsUrl": "https://mj-news.net/mleague/games/2026-12-14-b2",
+      "seats": [
+        "浅見真紀",
+        "朝倉康心",
+        "白鳥翔",
+        "石井一馬"
+      ],
+      "hands": [
+        {
+          "kyoku": "東1局",
+          "delta": [
+            -1000,
+            14000,
+            -13000,
+            0
+          ],
+          "events": [
+            {
+              "winner": "朝倉康心",
+              "type": "ロン",
+              "points": 12000,
+              "yaku": "役牌 東・役牌 白・トイトイ・ホンイツ",
+              "fu": "50符6翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東2局",
+          "delta": [
+            -1300,
+            -2600,
+            5200,
+            -1300
+          ],
+          "events": [
+            {
+              "winner": "白鳥翔",
+              "type": "ツモ",
+              "points": 5200,
+              "yaku": "役牌 南・役牌 發・ドラ1",
+              "fu": "40符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東3局",
+          "delta": [
+            -3900,
+            0,
+            3900,
+            0
+          ],
+          "events": [
+            {
+              "winner": "白鳥翔",
+              "type": "ロン",
+              "points": 3900,
+              "yaku": "リーチ・赤1",
+              "fu": "40符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東3局1本場",
+          "delta": [
+            -1000,
+            -1000,
+            3000,
+            -1000
+          ],
+          "events": [
+            {
+              "type": "流局",
+              "tenpai": "白鳥翔"
+            }
+          ]
+        },
+        {
+          "kyoku": "東3局2本場",
+          "delta": [
+            0,
+            1600,
+            0,
+            -1600
+          ],
+          "events": [
+            {
+              "winner": "朝倉康心",
+              "type": "ロン",
+              "points": 1000,
+              "yaku": "役牌 北",
+              "fu": "30符1翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東4局",
+          "delta": [
+            -2900,
+            0,
+            0,
+            2900
+          ],
+          "events": [
+            {
+              "winner": "石井一馬",
+              "type": "ロン",
+              "points": 2900,
+              "yaku": "リーチ・ピンフ",
+              "fu": "30符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "東4局1本場",
+          "delta": [
+            -1000,
+            -1000,
+            -1000,
+            3000
+          ],
+          "events": [
+            {
+              "type": "流局",
+              "tenpai": "石井一馬"
+            }
+          ]
+        },
+        {
+          "kyoku": "東4局2本場",
+          "delta": [
+            -3200,
+            -3200,
+            12600,
+            -6200
+          ],
+          "events": [
+            {
+              "winner": "白鳥翔",
+              "type": "ツモ",
+              "points": 12000,
+              "yaku": "リーチ・ツモ・ピンフ・一発・ドラ1・赤1・裏1",
+              "fu": "20符7翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南1局",
+          "delta": [
+            -8000,
+            0,
+            0,
+            8000
+          ],
+          "events": [
+            {
+              "winner": "石井一馬",
+              "type": "ロン",
+              "points": 8000,
+              "yaku": "リーチ・裏3",
+              "fu": "40符4翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南2局",
+          "delta": [
+            0,
+            0,
+            2600,
+            -2600
+          ],
+          "events": [
+            {
+              "winner": "白鳥翔",
+              "type": "ロン",
+              "points": 2600,
+              "yaku": "ジュンチャン",
+              "fu": "40符2翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局",
+          "delta": [
+            -2000,
+            -2000,
+            6000,
+            -2000
+          ],
+          "events": [
+            {
+              "winner": "白鳥翔",
+              "type": "ツモ",
+              "points": 6000,
+              "yaku": "役牌 白・ドラ2",
+              "fu": "30符3翻"
+            }
+          ]
+        },
+        {
+          "kyoku": "南3局1本場",
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "events": [
+            {
+              "type": "流局"
+            }
+          ]
+        },
+        {
+          "kyoku": "南4局2本場",
+          "delta": [
+            0,
+            0,
+            1600,
+            -1600
+          ],
+          "events": [
+            {
+              "winner": "白鳥翔",
+              "type": "ロン",
+              "points": 1000,
+              "yaku": "ピンフ",
+              "fu": "30符1翻"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "teamDay": [
+    {
+      "team": "KADOKAWAサクラナイツ",
+      "img": "assets/mleague/wp_wp-content_uploads_2019_09_a11b4bb3ba448d1fa402ac3dc62cc91f.png",
+      "points": 70.4,
+      "games": 2,
+      "tops": 1,
+      "lasts": 0
+    },
+    {
+      "team": "KONAMI 麻雀格闘倶楽部",
+      "img": "assets/mleague/wp_wp-content_uploads_2018_09_konami.png",
+      "points": 67.8,
+      "games": 2,
+      "tops": 1,
+      "lasts": 0
+    },
+    {
+      "team": "EARTH JETS",
+      "img": "assets/mleague/wp_wp-content_uploads_2025_08_jets.png",
+      "points": 43.7,
+      "games": 2,
+      "tops": 1,
+      "lasts": 0
+    },
+    {
+      "team": "渋谷ABEMAS",
+      "img": "assets/mleague/wp_wp-content_uploads_2018_09_4.png",
+      "points": 18.8,
+      "games": 2,
+      "tops": 1,
+      "lasts": 1
+    },
+    {
+      "team": "U-NEXT Pirates",
+      "img": "assets/mleague/wp_wp-content_uploads_2018_09_pirates_500_500.png",
+      "points": -12.9,
+      "games": 2,
+      "tops": 0,
+      "lasts": 0
+    },
+    {
+      "team": "赤坂ドリブンズ",
+      "img": "assets/mleague/wp_wp-content_uploads_2018_09_1.png",
+      "points": -49.6,
+      "games": 2,
+      "tops": 0,
+      "lasts": 1
+    },
+    {
+      "team": "BEAST X",
+      "img": "assets/mleague/wp_wp-content_uploads_2023_07_beast-2.png",
+      "points": -54.5,
+      "games": 2,
+      "tops": 0,
+      "lasts": 1
+    },
+    {
+      "team": "セガサミーフェニックス",
+      "img": "assets/mleague/wp_wp-content_uploads_2018_09_5.png",
+      "points": -83.7,
+      "games": 2,
+      "tops": 0,
+      "lasts": 1
+    }
+  ],
+  "dayMVP": {
+    "name": "白鳥 翔",
+    "team": "渋谷ABEMAS",
+    "img": "assets/mleague/wp_wp-content_uploads_2018_09_4.png",
+    "point": 65.9
+  },
   "standings": {
     "teams": [
       {
