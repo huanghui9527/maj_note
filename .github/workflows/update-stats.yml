@@ -2,7 +2,10 @@ name: Update Mahjong Soul Stats
 
 on:
   schedule:
-    - cron: '23 */2 * * *'  # 每 2 小时（GitHub 调度器会延迟/丢弃定时任务，提高频率保证每天至少成功一次）
+    # GitHub 会把该仓库的定时任务严重延迟/丢弃（实测每 2 小时的 cron 实际每天只跑 1~2 次，
+    # 且常落在日本时间 21~23 点比赛尚未全部结束时，导致前日战绩隔天才更新）。
+    # 改为每 10 分钟一次，配合脚本“取最近一个全部结束的比赛日”，保证比赛结束后尽快抓到结果。
+    - cron: '*/10 * * * *'
   workflow_dispatch: {}     # 支持在 Actions 页面手动触发
 
 concurrency:
